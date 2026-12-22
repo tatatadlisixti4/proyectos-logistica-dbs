@@ -5,7 +5,7 @@ Los bultos de devolución provenientes de tiendas hacia el centro de distribuci�
 
 La gestión diaria implicaba:
 - Cambiar el estado de cada pedido en la web interna **ADR**.
-- Auditar devoluciones cuando el pedido no traía voucher ni detalle físico.
+- Auditar devoluciones (pedido sin voucher ni detalle físico).
 - Obtener códigos, cantidades, importes, fechas y datos del cliente directamente de la interfaz web, ya que ADR no disponía de una función nativa para exportar el detalle de un pedido.
 
 Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad consolidada.
