@@ -56,7 +56,7 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 **1. Modelo y vistas en Power BI (SLA, merma y saldos)**
 
 <p align="center">
-  <img src="../media/01-etc-1.webp" width="48%" alt="Dashboard Power BI 1">
+  <img src="../media/01-etl-1.webp" width="48%" alt="Dashboard Power BI 1">
   <img src="../media/02-etl-2.webp" width="48%" alt="Dashboard Power BI 2">
 </p>
 
