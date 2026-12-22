@@ -7,7 +7,7 @@ Las fuentes principales de información eran:
 - **WMS GetPoint ATC:** RDM, detalle de RDM y saldos.
 - **Prisma / Web Krunch:** ajustes de tienda y vouchers de devolución (`Mertra`, `Merent`, `Vensal`, `Mersal`, etc.).
 - **Portal de facturación:** facturas y notas de crédito en formato XML.
-- **Sistemas de existencias paralelos y plataforma e-commerce:** stock, pedidos y devoluciones.
+- **Sistemas de existencias paralelos:** stock, pedidos y devoluciones.
 
 ## Arquitectura del ecosistema ETL
 El flujo integraba extracción multi-fuente, cruce relacional, valorización y publicación analítica:
