@@ -59,8 +59,7 @@ Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad c
 
 <p align="center">
   <video width="720" controls>
-    <source src="../media/dbsweb.mp4" type="video/mp4">
-    Tu navegador no soporta la etiqueta de video.
+    <source src="https://github.com/user-attachments/assets/TU_ENLACE_AQUI" type="video/mp4">
   </video>
 </p>
 
