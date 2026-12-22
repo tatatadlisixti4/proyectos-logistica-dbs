@@ -63,8 +63,8 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 **2. Extracción y consolidación ETL en consola**
 
 <p align="center">
-  <img src="../media/03-etl-3.jpeg" width="280" alt="Extracción ETL en consola 1">
-  <img src="../media/04-etl-4.jpeg" width="280" alt="Extracción ETL en consola 2">
+  <img src="../media/04-etl-4.jpeg" width="280" alt="Extracción ETL en consola 1">
+  <img src="../media/05-etl-5.jpeg" width="280" alt="Extracción ETL en consola 2">
 </p>
 
 ## Impacto
