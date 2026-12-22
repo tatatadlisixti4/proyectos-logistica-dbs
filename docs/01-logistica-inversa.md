@@ -15,8 +15,8 @@ Una plataforma modular en Python que unificaba cuatro frentes:
 Python · Playwright · pandas · XML Parsing · WMS GetPoint ATC · Zebra ZPL · DataMatrix
 
 ## Evidencia visual (desensibilizada)
-![Auditoría por escaneo](../media/01-auditoria-escaner.png)
-![Solicitud NC](../media/02-solicitud-nc.png)
+![Auditoría por escaneo](../media/01-log-inv-atc-saldo.jpg)
+![Solicitud NC](../media/02-log-inv-atc-saldo-2.jpg)
 
 ## Resultado
 Ciclo manual reducido de ~2 horas a menos de 10 minutos por devolución; trazabilidad completa desde la auditoría hasta la recepción en WMS.
