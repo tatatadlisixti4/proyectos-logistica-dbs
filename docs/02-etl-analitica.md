@@ -57,7 +57,7 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 
 <p align="center">
   <img src="../media/01-etc-1.webp" width="48%" alt="Dashboard Power BI 1">
-  <img src="../media/02-etc-2.webpp" width="48%" alt="Dashboard Power BI 2">
+  <img src="../media/02-etl-2.webpp" width="48%" alt="Dashboard Power BI 2">
 </p>
 
 **2. Extracción y consolidación ETL en consola**
