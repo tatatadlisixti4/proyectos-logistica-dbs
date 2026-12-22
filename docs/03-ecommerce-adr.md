@@ -52,7 +52,7 @@ Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad c
 
 <p align="center">
   <img src="../media/01-web-1.jpg" height="300" alt="Automatización ADR 1">
-  <img src="../media/02-web-2.jpg" height="300" alt="Automatización ADR 2">
+  <img src="../media/02-web-2.jpeg" height="300" alt="Automatización ADR 2">
 </p>
 
 **2. Trazabilidad y auditoría de devoluciones e-commerce**
