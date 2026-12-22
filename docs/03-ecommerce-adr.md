@@ -55,13 +55,6 @@ Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad c
   <img src="../media/02-web-2.jpeg" height="300" alt="Automatización ADR 2">
 </p>
 
-**2. Automatización cambio de estado y detalle pedido**
-
-<p align="center">
-  <video width="720" controls>
-    <source src="https://github.com/user-attachments/assets/TU_ENLACE_AQUI" type="video/mp4">
-  </video>
-</p>
 
 ## Impacto
 - Reducción drástica del tiempo operativo en el cambio de estado de pedidos: de digitación manual pedido por pedido a procesamiento masivo desde CSV.
