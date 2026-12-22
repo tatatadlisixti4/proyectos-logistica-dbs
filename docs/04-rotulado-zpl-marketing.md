@@ -8,7 +8,7 @@ El rotulado previo del centro de distribución no cubría las necesidades operat
 ## Qué construí
 Un **módulo generador de etiquetas Zebra ZPL** en Python, integrado como servicio transversal dentro de la plataforma de Logística Inversa, capaz de construir e imprimir etiquetas industriales de **100x50 mm** a partir de cualquier DataFrame de auditoría o pedido, enviando **bytes directos** a la impresora Zebra.
 
-### 1. Contenido y diseño de la etiqueta
+### 1. Contenido y diseño de la etiqueta LogInv
 Cada etiqueta incluye:
 - **HU / LPN** (identificador único para operaciones en WMS)
 - **EAN13**
@@ -24,7 +24,25 @@ Cada etiqueta incluye:
 - **DataMatrix con DUN14 (EAN13 + 0)** para lectura por PDA en almacén
 - **LPN en texto plano** (para casos donde se requiere visualizar la cadena sin leer el código de barras)
 
-### 2. Integración en los distintos flujos
+### 2. Contenido y diseño etiqueta Marketing
+Cada etiqueta incluye:
+- **Identificador**
+- **Cliente**
+- **Local/Tienda**
+- **N° Bulto**
+- **Nombre Solicitud**
+- **Fecha Solicitud**
+- **Información Logística** (Posición/Caída)
+
+### 3. Contenido y diseño etiqueta E-commerce
+Cada etiqueta incluye:
+- **ID Entrega e ID Bulto**
+- **Total de pedidos**
+- **Total unidades**
+- **Tipo de bulto**(Merma/Ingresar)
+- **Fecha entrega**
+
+### 4. Integración en los distintos flujos
 El módulo ZPL se invoca desde múltiples puntos del sistema:
 - **Auditorías de logística inversa:** al seleccionar una auditoría se imprimen tantos rótulos como registros tenga el DataFrame.
 - **Solicitud de Nota de Crédito:** al finalizar el ingreso de una NC.
@@ -32,7 +50,7 @@ El módulo ZPL se invoca desde múltiples puntos del sistema:
 - **LogInv E-commerce:** generación de rótulos para bultos y unidades clasificadas.
 - **Marketing / insumos:** pipeline ETL que procesa planillas de pedidos de terceros y genera en lote código ZPL nativo, eliminando el armado manual en PowerPoint.
 
-### 3. Lógica operativa y valor para almacén
+### 5. Lógica operativa y valor para almacén
 - Como cada devolución es una auditoría y cada bulto un registro, la etiqueta lleva `auditoría - registro`, permitiendo que la recepción automatizada en WMS sepa exactamente qué contiene y a qué destino pertenece sin volver a pistolear en PDA.
 - La clasificación de riesgo y el destino impresos en tamaño visible evitan que el operador tenga que consultar el WMS o preguntar a otra área antes de almacenar, reubicar o dar de baja.
 - El DataMatrix (DUN14) permite que la operación estándar de bodega (recepcionar, reubicar, reponer, pickear) siga funcionando con PDA aunque la recepción de RDM esté automatizada.
