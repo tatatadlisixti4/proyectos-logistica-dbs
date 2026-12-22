@@ -10,11 +10,11 @@ Antes de la plataforma, todo el proceso era manual: planillas Excel, digitación
 ## Clasificación y destino de los bultos
 Los bultos aceptados se clasificaban en:
 - **Merma** (`Mertra`, `Merent`, `Vensal`, `Mersal`)
-- **E-commerce**
+- **E-commerce** (Bultos con pedidos web devueltos al CD)
 - **Devolución** (sobrestock, recall y otros motivos con destino físico al CD/bodega)
 - **Traspasos** (entre tiendas o hacia E-commerce)
 
-El sistema integraba el **WMS del CD (GetPoint ATC)**, sistemas de existencias paralelos, el **portal de facturación** y la **plataforma web interna** de e-commerce.
+El sistema integraba el **WMS del CD (GetPoint ATC)**, **sistemas de existencias paralelos (Krunch/Prisma)**, el **portal de facturación** y una fuente de datos **excel colaborativa** en la que recaían las solcitudes de NC.
 
 ## Arquitectura y módulos construidos
 
@@ -43,14 +43,13 @@ Automatización desarrollada:
 1. Aprobar SDR para generar RDM.
 2. Generar HU y volcar los registros desde la auditoría (agrupando por destino para crear LPN únicos).
 3. Verificar **cuadratura 0**.
-4. Gestionar la interpretación de lotes por marca importada.
+4. Gestionar la interpretación de lotes por marca importada (Correo en automático a dirección técnica para la validación de la interpretación de mi sistema).
 5. Aprobar RDM.
 6. Imprimir rótulos.
 
 **Resultado:** el proceso completo se reduce a seleccionar SDR, seleccionar auditoría, validar cuadratura 0 e imprimir.
 
 ### 5. Integraciones adicionales
-- **E-commerce ADR:** automatización de cambio de estado de pedidos (individual y masivo desde CSV) y extracción de detalle de pedidos mediante Playwright, consolidando códigos, cantidades, importes, fechas y datos asociados.
 - **Rotulado masivo para Marketing:** pipeline ETL que procesa planillas de pedidos de terceros y genera en lote código ZPL nativo para impresión directa en Zebra.
 - **Saldos y existencias WMS:** consultas por ubicación y existencias con detalle LPN/HU y exportación directa a `.xlsx` en dos pasos.
 
