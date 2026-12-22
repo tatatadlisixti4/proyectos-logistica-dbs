@@ -8,7 +8,7 @@ El rotulado previo del centro de distribución no cubría las necesidades operat
 ## Qué construí
 Un **módulo generador de etiquetas Zebra ZPL** en Python, integrado como servicio transversal dentro de la plataforma de Logística Inversa, capaz de construir e imprimir etiquetas industriales de **100x50 mm** a partir de cualquier DataFrame de auditoría o pedido, enviando **bytes directos** a la impresora Zebra.
 
-### 1. Contenido y diseño de la etiqueta LogInv
+### 1. Rótulo Logística Inversa CD
 Cada etiqueta incluye:
 - **HU / LPN** (identificador único para operaciones en WMS)
 - **EAN13**
@@ -24,7 +24,7 @@ Cada etiqueta incluye:
 - **DataMatrix con DUN14 (EAN13 + 0)** para lectura por PDA en almacén
 - **LPN en texto plano** (para casos donde se requiere visualizar la cadena sin leer el código de barras)
 
-### 2. Contenido y diseño etiqueta Marketing
+### 2. Rótulo Solicitudes Marketing
 Cada etiqueta incluye:
 - **Identificador**
 - **Cliente**
@@ -34,7 +34,7 @@ Cada etiqueta incluye:
 - **Fecha Solicitud**
 - **Información Logística** (Posición/Caída)
 
-### 3. Contenido y diseño etiqueta E-commerce
+### 3. Rótulo Devoluciones E-commerce
 Cada etiqueta incluye:
 - **ID Entrega e ID Bulto**
 - **Total de pedidos**
