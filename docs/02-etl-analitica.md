@@ -51,11 +51,14 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 
 ## Evidencia visual
 
-**1. Modelo y vistas en Power BI (SLA, merma y saldos)**
+**1. Vistas en Power BI (SLA, merma y devoluciones)**
 
 <p align="center">
   <img src="../media/devoluciones.png" width="480" height="360" alt="Dashboard Power BI 1">
   <img src="../media/merma-tiendas.png" width="480" height="360" alt="Dashboard Power BI 2">
+</p>
+<p align="center">
+  <img src="../media/productos.png" width="480" height="360" alt="Dashboard Power BI 3">
 </p>
 
 **2. Extracción y consolidación ETL en consola**
