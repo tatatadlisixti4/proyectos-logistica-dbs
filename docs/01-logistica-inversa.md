@@ -1,0 +1,22 @@
+# 01 — Plataforma Modular de Logística Inversa y Control Operacional
+
+## Contexto
+El área de logística inversa gestionaba bultos desde tiendas, clientes terceros y profesionales mediante planillas Excel, digitación manual y solicitudes de nota de crédito repetitivas. No existía trazabilidad integrada entre auditoría, facturación y recepción en WMS.
+
+## Qué construí
+Una plataforma modular en Python que unificaba cuatro frentes:
+
+1. **Auditoría física tipo "caja registradora":** carga del maestro WMS en memoria y captura por escaneo EAN13 + lote para obtener SKU, descripción, vencimiento y clasificación de riesgo en un DataFrame.
+2. **Solicitud de nota de crédito automatizada:** navegación al portal de facturación, descarga y parseo de XML, cruce con la auditoría, cálculo de importes y completado del formulario corporativo.
+3. **Rotulado ZPL / DataMatrix:** generación e impresión de etiquetas Zebra con HU/LPN, EAN13, SKU, lote, vencimiento, riesgo, bodega y destino.
+4. **Recepción WMS (SDR/RDM):** automatización de aprobación de SDR, generación de RDM y HU, volcado de registros desde auditoría, verificación de cuadratura 0 y aprobación.
+
+## Stack
+Python · Playwright · pandas · XML Parsing · WMS GetPoint ATC · Zebra ZPL · DataMatrix
+
+## Evidencia visual (desensibilizada)
+![Auditoría por escaneo](../media/01-auditoria-escaner.png)
+![Solicitud NC](../media/02-solicitud-nc.png)
+
+## Resultado
+Ciclo manual reducido de ~2 horas a menos de 10 minutos por devolución; trazabilidad completa desde la auditoría hasta la recepción en WMS.
