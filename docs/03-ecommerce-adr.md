@@ -51,8 +51,8 @@ Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad c
 **1. Cambio de estado masivo y extracción de detalle en ADR**
 
 <p align="center">
-  <img src="../media/11-adr-1.webp" height="300" alt="Automatización ADR 1">
-  <img src="../media/12-adr-2.webp" height="300" alt="Automatización ADR 2">
+  <img src="../media/01-web-1.jpg" height="300" alt="Automatización ADR 1">
+  <img src="../media/02-web-2.jpg" height="300" alt="Automatización ADR 2">
 </p>
 
 **2. Trazabilidad y auditoría de devoluciones e-commerce**
