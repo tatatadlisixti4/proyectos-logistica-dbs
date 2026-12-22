@@ -55,10 +55,13 @@ Todo el proceso se realizaba manualmente, pedido por pedido y sin trazabilidad c
   <img src="../media/02-web-2.jpeg" height="300" alt="Automatización ADR 2">
 </p>
 
-**2. Trazabilidad y auditoría de devoluciones e-commerce**
+**2. Automatización cambio de estado y detalle pedido**
 
 <p align="center">
-  <img src="../media/13-adr-3.webp" height="300" alt="Trazabilidad devoluciones e-commerce">
+  <video width="720" controls>
+    <source src="../media/dbsweb.mp4" type="video/mp4">
+    Tu navegador no soporta la etiqueta de video.
+  </video>
 </p>
 
 ## Impacto
