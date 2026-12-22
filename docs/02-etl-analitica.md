@@ -51,11 +51,11 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 
 ## Evidencia visual
 
-**1. Modelo y vistas en Power BI (SLA, merma y saldos) / Dashboard Consola más funcionalidad no terminada (me decidí por PowerBi)**
+**1. Modelo y vistas en Power BI (SLA, merma y saldos)**
 
 <p align="center">
-  <img src="../media/01-etl-1.webp" width="480" height="360" alt="Dashboard Power BI 1">
-  <img src="../media/02-etl-2.webp" width="480" height="360" alt="Dashboard Python 2">
+  <img src="../media/devoluciones.png" width="480" height="360" alt="Dashboard Power BI 1">
+  <img src="../media/merma-tiendas.png" width="480" height="360" alt="Dashboard Power BI 2">
 </p>
 
 **2. Extracción y consolidación ETL en consola**
