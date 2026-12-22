@@ -56,15 +56,15 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 **1. Modelo y vistas en Power BI (SLA, merma y saldos)**
 
 <p align="center">
-  <img src="../media/01-etl-1.webp" width="48%" alt="Dashboard Power BI 1">
-  <img src="../media/02-etl-2.webp" width="48%" alt="Dashboard Power BI 2">
+  <img src="../media/01-etl-1.webp" width="480" height="360" alt="Dashboard Power BI 1">
+  <img src="../media/02-etl-2.webp" width="480" height="360" alt="Dashboard Power BI 2">
 </p>
 
 **2. Extracción y consolidación ETL en consola**
 
 <p align="center">
-  <img src="../media/04-etl-4.jpeg" width="280" alt="Extracción ETL en consola 1">
-  <img src="../media/05-etl-5.jpeg" width="280" alt="Extracción ETL en consola 2">
+  <img src="../media/04-etl-4.jpeg" width="480" height="360" alt="Extracción ETL en consola 1">
+  <img src="../media/05-etl-5.jpeg" width="480" height="360" alt="Extracción ETL en consola 2">
 </p>
 
 ## Impacto
