@@ -45,20 +45,20 @@ El módulo ZPL se invoca desde múltiples puntos del sistema:
 
 ## Evidencia visual
 
-**1. Etiquetas Zebra ZPL / DataMatrix generadas**
+**1. Etiquetas Zebra ZPL Solicitudes Marketing**
 
 <p align="center">
-  <img src="../media/14-zpl-1.webp" height="320" alt="Etiqueta Zebra ZPL 1">
-  <img src="../media/15-zpl-2.webp" height="320" alt="Etiqueta Zebra ZPL 2">
+  <img src="../media/01-marketing-1.jpg" height="320" alt="Etiqueta Zebra ZPL 1">
+  <img src="../media/02-marketing-2.jpg" height="320" alt="Etiqueta Zebra ZPL 2">
 </p>
 
-**2. Generación de rótulos y flujo de impresión**
+**2. Etiquietas Zebra ZPL Datamatrix LogInv**
 
 <p align="center">
-  <video width="720" controls>
-    <source src="https://github.com/user-attachments/assets/TU_ENLACE_AQUI" type="video/mp4">
-  </video>
+  <img src="../media/03-zpl-3.png" width="480" height="370" alt="Etiqueta Zebra ZPL 3">
+  <img src="../media/04-zpl-4.png" width="480" height="370" alt="Etiqueta Zebra ZPL 4">
 </p>
+
 
 ## Impacto
 - Estandarización del rotulado para todos los bultos de logística inversa y otros departamentos del centro de distribución.
