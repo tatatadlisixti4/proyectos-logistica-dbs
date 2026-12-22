@@ -51,8 +51,6 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 
 ## Evidencia visual
 
-*(Sube aquí tus capturas desensibilizadas de Power BI y/o de la consola de extracción ETL. Ejemplo de estructura:)*
-
 **1. Modelo y vistas en Power BI (SLA, merma y saldos)**
 
 <p align="center">
