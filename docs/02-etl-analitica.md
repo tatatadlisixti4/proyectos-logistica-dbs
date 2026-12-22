@@ -7,7 +7,7 @@ Las fuentes principales de información eran:
 - **WMS GetPoint ATC:** RDM, detalle de RDM y saldos.
 - **Prisma / Web Krunch:** ajustes de tienda y vouchers de devolución (`Mertra`, `Merent`, `Vensal`, `Mersal`, etc.).
 - **Portal de facturación:** facturas y notas de crédito en formato XML.
-- **Sistemas de existencias paralelos:** stock, pedidos y devoluciones.
+- **Planilla colaborativa:** solicitudes de nc.
 
 ## Arquitectura del ecosistema ETL
 El flujo integraba extracción multi-fuente, cruce relacional, valorización y publicación analítica:
@@ -19,15 +19,15 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 ## Módulos y capacidades construidas
 
 ### 1. Ingesta y consolidación multi-fuente
-- **WMS GetPoint ATC:** extracción de RDM, detalle de RDM y saldos.
+- **WMS GetPoint ATC:** extracción de RDM, detalle de RDM y saldos de existencias (para obtener ubicación, sku, hu, lpn, etc).
 - **Prisma / Web Krunch:** extracción de ajustes de tienda, vouchers de devolución y tipos de merma (`Mersal`, `Mertra`, `Merent`, `Vensal`, etc.).
 - **Portal de facturación:** descarga y parseo en memoria de XML de facturas para obtener razón social, RUT, referencia, fecha, montos y SKUs facturados.
 - **Notas de crédito:** consolidación desde hojas colaborativas y solicitudes generadas por la plataforma de logística inversa.
 
 ### 2. Cruces relacionales y valorización
-- Cruce entre el detalle de RDM del WMS y los vouchers de ajuste de tienda DBS.
-- Cruce entre RDM y facturas de clientes terceros y canal profesional.
-- Cálculo de importes en base a unidades auditadas/recepcionadas y montos facturados.
+- Cruce entre el detalle de RDM del WMS y los vouchers de ajuste de tienda DBS / facturas clientes terceros y canal profesional.
+- Cruce entre RDM y solcitudes NC.
+- Cálculo de importes en base a unidades auditadas/recepcionadas y montos facturados/ajustados.
 - Separación de merma bruta y merma neta por tienda y por canal.
 - Clasificación de riesgo asociada a los SKUs (inocuos, inflamables, etc.).
 
@@ -51,11 +51,11 @@ El flujo integraba extracción multi-fuente, cruce relacional, valorización y p
 
 ## Evidencia visual
 
-**1. Modelo y vistas en Power BI (SLA, merma y saldos)**
+**1. Modelo y vistas en Power BI (SLA, merma y saldos) / Dashboard Consola más funcionalidad no terminada (me decidí por PowerBi)**
 
 <p align="center">
   <img src="../media/01-etl-1.webp" width="480" height="360" alt="Dashboard Power BI 1">
-  <img src="../media/02-etl-2.webp" width="480" height="360" alt="Dashboard Power BI 2">
+  <img src="../media/02-etl-2.webp" width="480" height="360" alt="Dashboard Python 2">
 </p>
 
 **2. Extracción y consolidación ETL en consola**
