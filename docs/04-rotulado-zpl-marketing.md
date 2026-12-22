@@ -48,8 +48,8 @@ El módulo ZPL se invoca desde múltiples puntos del sistema:
 **1. Etiquetas Zebra ZPL Solicitudes Marketing**
 
 <p align="center">
-  <img src="../media/01-marketing-1.jpg" height="320" alt="Etiqueta Zebra ZPL 1">
-  <img src="../media/02-marketing-2.jpg" height="320" alt="Etiqueta Zebra ZPL 2">
+  <img src="../media/01-marketing-1.png" width="480" height="370" alt="Etiqueta Zebra ZPL 1">
+  <img src="../media/02-marketing-2.png" width="480" height="370" alt="Etiqueta Zebra ZPL 2">
 </p>
 
 **2. Etiquietas Zebra ZPL Datamatrix LogInv**
