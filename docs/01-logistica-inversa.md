@@ -16,22 +16,25 @@ Python · Playwright · pandas · XML Parsing · WMS GetPoint ATC · Zebra ZPL �
 
 ## Evidencia visual
 
-**1. Auditoría y consultas sobre WMS (saldos y control operacional)**  
-<p align="center">
-  <img src="../media/01-log-inv-atc-saldo.webp" width="280" alt="Consulta de saldos WMS">
-  <img src="../media/02-log-inv-atc-saldo-2.webp" width="280" alt="Operación WMS">
-</p>
+**1. Rotulado ZPL y Solicitud de Nota de Crédito**
 
-**2. Solicitud de Nota de Crédito y flujo documental automatizado**  
 <p align="center">
-  <img src="../media/05-log-inv-sol-nc.webp" width="280" alt="Solicitud NC">
+  <img src="../media/03-log-inv-zpl-1.webp" width="280" alt="Rotulado ZPL 1">
   <img src="../media/06-log-inv-sol-nc-2.webp" width="280" alt="Solicitud NC 2">
 </p>
 
-**3. Generación de rótulos ZPL / Zebra y estación de trabajo**  
+**2. Solicitud de Nota de Crédito y Consulta de Saldos WMS**
+
 <p align="center">
-  <img src="../media/03-log-inv-zpl-1.webp" width="280" alt="Rotulado ZPL 1">
+  <img src="../media/05-log-inv-sol-nc.webp" width="280" alt="Solicitud NC">
+  <img src="../media/01-log-inv-atc-saldo.webp" width="280" alt="Consulta de saldos WMS">
+</p>
+
+**3. Operación en estación de trabajo (consola + WMS)**
+
+<p align="center">
   <img src="../media/04-log-inv-zpl-2.webp" width="48%" alt="Rotulado ZPL 2">
+  <img src="../media/02-log-inv-atc-saldo-2.webp" width="48%" alt="Operación WMS">
 </p>
 
 ## Resultado
