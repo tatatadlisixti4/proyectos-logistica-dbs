@@ -16,7 +16,7 @@ Python · Playwright · pandas · XML Parsing · WMS GetPoint ATC · Zebra ZPL �
 
 ## Evidencia visual (desensibilizada)
 <p align="center">
-  <img src="../media/01-log-inv-atc-saldo.webp" width="48%" alt="Auditoría">
+  <img src="../media/04-log-inv-zpl-2.webp" width="48%" alt="Auditoría">
   <img src="../media/02-log-inv-atc-saldo-2.webp" width="48%" alt="Operación WMS">
 </p>
 
